@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/after-effects-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install After Effects 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-FB7185?style=for-the-badge&logo=apple&logoColor=white" alt="Install After Effects 2027">
   </a>
 </p>
 
